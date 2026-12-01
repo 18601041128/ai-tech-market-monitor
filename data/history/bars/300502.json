@@ -33915,11 +33915,24 @@
       "high": 247.37,
       "low": 216.0,
       "volume": 1264866.0,
-      "amount": 28919941600.23,
+      "amount": 28919941600.0,
       "amplitude_pct": 13.83,
       "pct": 5.98,
       "change": 13.56,
       "turnover_pct": 10.08
+    },
+    {
+      "date": "2026-12-01",
+      "open": 230.4,
+      "close": 220.92,
+      "high": 233.89,
+      "low": 220.58,
+      "volume": 935163.0,
+      "amount": 21201428583.26,
+      "amplitude_pct": 5.54,
+      "pct": -8.1,
+      "change": -19.48,
+      "turnover_pct": 7.45
     }
   ]
 }
