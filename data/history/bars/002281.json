@@ -783,6 +783,19 @@
       "pct": null,
       "change": null,
       "turnover_pct": null
+    },
+    {
+      "date": "2026-12-03",
+      "open": 121.57,
+      "close": 123.7,
+      "high": 127.46,
+      "low": 119.8,
+      "volume": 898044.0,
+      "amount": null,
+      "amplitude_pct": null,
+      "pct": null,
+      "change": null,
+      "turnover_pct": null
     }
   ]
 }
