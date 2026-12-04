@@ -5385,6 +5385,19 @@
       "pct": -0.7,
       "change": -0.006,
       "turnover_pct": 28.86
+    },
+    {
+      "date": "2026-12-04",
+      "open": 0.867,
+      "close": 0.806,
+      "high": 0.88,
+      "low": 0.806,
+      "volume": 7982526.0,
+      "amount": 675429462.4,
+      "amplitude_pct": 8.67,
+      "pct": -5.62,
+      "change": -0.048,
+      "turnover_pct": 42.57
     }
   ]
 }
