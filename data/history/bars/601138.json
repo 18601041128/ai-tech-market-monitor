@@ -5,19 +5,6 @@
   "adjustment": "qfq",
   "bars": [
     {
-      "date": "2026-09-04",
-      "open": 63.84,
-      "close": 63.69,
-      "high": 65.3,
-      "low": 63.3,
-      "volume": 1295498.0,
-      "amount": null,
-      "amplitude_pct": null,
-      "pct": null,
-      "change": null,
-      "turnover_pct": null
-    },
-    {
       "date": "2026-09-07",
       "open": 64.6,
       "close": 66.57,
