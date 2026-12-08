@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
   "timezone": "Asia/Shanghai",
-  "fetched_at": "2026-12-08T19:01:43+08:00",
+  "fetched_at": "2026-12-08T20:16:03+08:00",
   "trading_date": "2026-12-08",
-  "runtime_seconds": 6.51,
+  "runtime_seconds": 7.71,
   "counts": {
     "expected": 27,
     "received": 27,
-    "verified_2_sources": 6,
-    "single_source": 21,
+    "verified_2_sources": 5,
+    "single_source": 22,
     "data_conflict": 0,
     "failed": 0
   },
@@ -340,15 +340,8 @@
       "amount": 125580000.0,
       "turnover_pct": 5.11,
       "source_time": "2026-12-08T16:14:36+08:00",
-      "status": "verified_2_sources",
-      "crosscheck": {
-        "secondary_source": "eastmoney",
-        "secondary_price": 1.454,
-        "secondary_pct": 2.61,
-        "price_diff": 0.0,
-        "pct_diff": 0.0,
-        "secondary_source_time": "2026-12-08T16:11:36+08:00"
-      },
+      "status": "single_source",
+      "crosscheck": null,
       "source_date": "2026-12-08"
     },
     "002230": {
@@ -584,8 +577,15 @@
       "amount": 10491260000.0,
       "turnover_pct": 7.08,
       "source_time": "2026-12-08T16:14:54+08:00",
-      "status": "single_source",
-      "crosscheck": null,
+      "status": "verified_2_sources",
+      "crosscheck": {
+        "secondary_source": "eastmoney",
+        "secondary_price": 1.448,
+        "secondary_pct": 3.35,
+        "price_diff": 0.0,
+        "pct_diff": 0.0,
+        "secondary_source_time": "2026-12-08T16:11:54+08:00"
+      },
       "source_date": "2026-12-08"
     },
     "588230": {
@@ -607,15 +607,8 @@
       "amount": 250050000.0,
       "turnover_pct": 16.81,
       "source_time": "2026-12-08T16:14:58+08:00",
-      "status": "verified_2_sources",
-      "crosscheck": {
-        "secondary_source": "eastmoney",
-        "secondary_price": 1.385,
-        "secondary_pct": 5.16,
-        "price_diff": 0.0,
-        "pct_diff": 0.0,
-        "secondary_source_time": "2026-12-08T16:11:58+08:00"
-      },
+      "status": "single_source",
+      "crosscheck": null,
       "source_date": "2026-12-08"
     },
     "000988": {
