@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
   "timezone": "Asia/Shanghai",
-  "fetched_at": "2026-12-16T06:55:18+08:00",
+  "fetched_at": "2026-12-16T09:00:04+08:00",
   "trading_date": "2026-12-16",
-  "runtime_seconds": 7.39,
+  "runtime_seconds": 4.61,
   "counts": {
     "expected": 27,
     "received": 27,
-    "verified_2_sources": 7,
-    "single_source": 20,
+    "verified_2_sources": 0,
+    "single_source": 27,
     "data_conflict": 0,
     "failed": 0
   },
@@ -32,15 +32,8 @@
       "amount": 415540000.0,
       "turnover_pct": 28.25,
       "source_time": "2026-12-15T16:14:45+08:00",
-      "status": "verified_2_sources",
-      "crosscheck": {
-        "secondary_source": "eastmoney",
-        "secondary_price": 0.783,
-        "secondary_pct": 0.26,
-        "price_diff": 0.0,
-        "pct_diff": 0.0,
-        "secondary_source_time": "2026-12-15T15:34:33+08:00"
-      },
+      "status": "single_source",
+      "crosscheck": null,
       "source_date": "2026-12-15"
     },
     "300502": {
@@ -159,15 +152,8 @@
       "amount": 1928200000.0,
       "turnover_pct": 8.1,
       "source_time": "2026-12-15T16:14:59+08:00",
-      "status": "verified_2_sources",
-      "crosscheck": {
-        "secondary_source": "eastmoney",
-        "secondary_price": 0.409,
-        "secondary_pct": 0.74,
-        "price_diff": 0.0,
-        "pct_diff": 0.0,
-        "secondary_source_time": "2026-12-15T16:11:34+08:00"
-      },
+      "status": "single_source",
+      "crosscheck": null,
       "source_date": "2026-12-15"
     },
     "601138": {
@@ -223,15 +209,8 @@
       "amount": 616540000.0,
       "turnover_pct": 3.73,
       "source_time": "2026-12-15T16:14:55+08:00",
-      "status": "verified_2_sources",
-      "crosscheck": {
-        "secondary_source": "eastmoney",
-        "secondary_price": 0.878,
-        "secondary_pct": 1.15,
-        "price_diff": 0.0,
-        "pct_diff": 0.0,
-        "secondary_source_time": "2026-12-15T16:11:37+08:00"
-      },
+      "status": "single_source",
+      "crosscheck": null,
       "source_date": "2026-12-15"
     },
     "002008": {
@@ -340,15 +319,8 @@
       "amount": 61020000.0,
       "turnover_pct": 2.55,
       "source_time": "2026-12-15T16:14:52+08:00",
-      "status": "verified_2_sources",
-      "crosscheck": {
-        "secondary_source": "eastmoney",
-        "secondary_price": 1.386,
-        "secondary_pct": -1.07,
-        "price_diff": 0.0,
-        "pct_diff": 0.0,
-        "secondary_source_time": "2026-12-15T16:11:52+08:00"
-      },
+      "status": "single_source",
+      "crosscheck": null,
       "source_date": "2026-12-15"
     },
     "002230": {
@@ -462,15 +434,8 @@
       "amount": 2539790000.0,
       "turnover_pct": 6.08,
       "source_time": "2026-12-15T16:14:54+08:00",
-      "status": "verified_2_sources",
-      "crosscheck": {
-        "secondary_source": "eastmoney",
-        "secondary_price": 0.913,
-        "secondary_pct": 1.22,
-        "price_diff": 0.0,
-        "pct_diff": 0.0,
-        "secondary_source_time": "2026-12-15T16:11:54+08:00"
-      },
+      "status": "single_source",
+      "crosscheck": null,
       "source_date": "2026-12-15"
     },
     "002371": {
@@ -584,15 +549,8 @@
       "amount": 7470540000.0,
       "turnover_pct": 4.99,
       "source_time": "2026-12-15T16:14:48+08:00",
-      "status": "verified_2_sources",
-      "crosscheck": {
-        "secondary_source": "eastmoney",
-        "secondary_price": 1.42,
-        "secondary_pct": 0.64,
-        "price_diff": 0.0,
-        "pct_diff": 0.0,
-        "secondary_source_time": "2026-12-15T16:11:40+08:00"
-      },
+      "status": "single_source",
+      "crosscheck": null,
       "source_date": "2026-12-15"
     },
     "588230": {
@@ -614,15 +572,8 @@
       "amount": 112690000.0,
       "turnover_pct": 8.4,
       "source_time": "2026-12-15T16:14:58+08:00",
-      "status": "verified_2_sources",
-      "crosscheck": {
-        "secondary_source": "eastmoney",
-        "secondary_price": 1.384,
-        "secondary_pct": 0.87,
-        "price_diff": 0.0,
-        "pct_diff": 0.0,
-        "secondary_source_time": "2026-12-15T16:11:48+08:00"
-      },
+      "status": "single_source",
+      "crosscheck": null,
       "source_date": "2026-12-15"
     },
     "000988": {
