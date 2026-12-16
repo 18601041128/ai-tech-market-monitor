@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
   "timezone": "Asia/Shanghai",
-  "fetched_at": "2026-12-16T22:12:04+08:00",
+  "fetched_at": "2026-12-16T23:54:09+08:00",
   "trading_date": "2026-12-16",
-  "runtime_seconds": 5.85,
+  "runtime_seconds": 6.23,
   "counts": {
     "expected": 27,
     "received": 27,
-    "verified_2_sources": 0,
-    "single_source": 27,
+    "verified_2_sources": 7,
+    "single_source": 20,
     "data_conflict": 0,
     "failed": 0
   },
@@ -32,8 +32,15 @@
       "amount": 633800000.0,
       "turnover_pct": 41.63,
       "source_time": "2026-12-16T16:14:51+08:00",
-      "status": "single_source",
-      "crosscheck": null,
+      "status": "verified_2_sources",
+      "crosscheck": {
+        "secondary_source": "eastmoney",
+        "secondary_price": 0.808,
+        "secondary_pct": 3.19,
+        "price_diff": 0.0,
+        "pct_diff": 0.0,
+        "secondary_source_time": "2026-12-16T15:34:51+08:00"
+      },
       "source_date": "2026-12-16"
     },
     "300502": {
@@ -150,10 +157,17 @@
       "prev_close": 0.409,
       "volume_raw": 119551384.0,
       "amount": 5004950000.0,
-      "turnover_pct": 20.28,
+      "turnover_pct": 19.17,
       "source_time": "2026-12-16T16:14:45+08:00",
-      "status": "single_source",
-      "crosscheck": null,
+      "status": "verified_2_sources",
+      "crosscheck": {
+        "secondary_source": "eastmoney",
+        "secondary_price": 0.421,
+        "secondary_pct": 2.93,
+        "price_diff": 0.0,
+        "pct_diff": 0.0,
+        "secondary_source_time": "2026-12-16T16:11:45+08:00"
+      },
       "source_date": "2026-12-16"
     },
     "601138": {
@@ -207,10 +221,17 @@
       "prev_close": 0.878,
       "volume_raw": 10792536.0,
       "amount": 967330000.0,
-      "turnover_pct": 5.73,
+      "turnover_pct": 5.75,
       "source_time": "2026-12-16T16:14:52+08:00",
-      "status": "single_source",
-      "crosscheck": null,
+      "status": "verified_2_sources",
+      "crosscheck": {
+        "secondary_source": "eastmoney",
+        "secondary_price": 0.902,
+        "secondary_pct": 2.73,
+        "price_diff": 0.0,
+        "pct_diff": 0.0,
+        "secondary_source_time": "2026-12-16T16:11:52+08:00"
+      },
       "source_date": "2026-12-16"
     },
     "002008": {
@@ -319,8 +340,15 @@
       "amount": 74510000.0,
       "turnover_pct": 3.1,
       "source_time": "2026-12-16T16:14:33+08:00",
-      "status": "single_source",
-      "crosscheck": null,
+      "status": "verified_2_sources",
+      "crosscheck": {
+        "secondary_source": "eastmoney",
+        "secondary_price": 1.403,
+        "secondary_pct": 1.23,
+        "price_diff": 0.0,
+        "pct_diff": 0.0,
+        "secondary_source_time": "2026-12-16T16:11:33+08:00"
+      },
       "source_date": "2026-12-16"
     },
     "002230": {
@@ -432,10 +460,17 @@
       "prev_close": 0.913,
       "volume_raw": 32609817.0,
       "amount": 2992830000.0,
-      "turnover_pct": 7.07,
+      "turnover_pct": 7.1,
       "source_time": "2026-12-16T16:14:59+08:00",
-      "status": "single_source",
-      "crosscheck": null,
+      "status": "verified_2_sources",
+      "crosscheck": {
+        "secondary_source": "eastmoney",
+        "secondary_price": 0.913,
+        "secondary_pct": 0.0,
+        "price_diff": 0.0,
+        "pct_diff": 0.0,
+        "secondary_source_time": "2026-12-16T16:11:33+08:00"
+      },
       "source_date": "2026-12-16"
     },
     "002371": {
@@ -549,8 +584,15 @@
       "amount": 8386820000.0,
       "turnover_pct": 5.57,
       "source_time": "2026-12-16T16:14:59+08:00",
-      "status": "single_source",
-      "crosscheck": null,
+      "status": "verified_2_sources",
+      "crosscheck": {
+        "secondary_source": "eastmoney",
+        "secondary_price": 1.419,
+        "secondary_pct": -0.07,
+        "price_diff": 0.0,
+        "pct_diff": 0.0,
+        "secondary_source_time": "2026-12-16T16:11:59+08:00"
+      },
       "source_date": "2026-12-16"
     },
     "588230": {
@@ -570,10 +612,17 @@
       "prev_close": 1.384,
       "volume_raw": 834635.0,
       "amount": 116660000.0,
-      "turnover_pct": 8.53,
+      "turnover_pct": 8.33,
       "source_time": "2026-12-16T16:15:00+08:00",
-      "status": "single_source",
-      "crosscheck": null,
+      "status": "verified_2_sources",
+      "crosscheck": {
+        "secondary_source": "eastmoney",
+        "secondary_price": 1.394,
+        "secondary_pct": 0.72,
+        "price_diff": 0.0,
+        "pct_diff": 0.0,
+        "secondary_source_time": "2026-12-16T16:12:00+08:00"
+      },
       "source_date": "2026-12-16"
     },
     "000988": {
