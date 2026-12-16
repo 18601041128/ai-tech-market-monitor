@@ -5,19 +5,6 @@
   "adjustment": "qfq",
   "bars": [
     {
-      "date": "2026-09-15",
-      "open": 3879.73,
-      "close": 3864.28,
-      "high": 3891.62,
-      "low": 3858.15,
-      "volume": 440907766.0,
-      "amount": null,
-      "amplitude_pct": null,
-      "pct": null,
-      "change": null,
-      "turnover_pct": null
-    },
-    {
       "date": "2026-09-16",
       "open": 3861.75,
       "close": 3891.6,
@@ -778,6 +765,19 @@
       "high": 3642.43,
       "low": 3615.52,
       "volume": 442483357.0,
+      "amount": null,
+      "amplitude_pct": null,
+      "pct": null,
+      "change": null,
+      "turnover_pct": null
+    },
+    {
+      "date": "2026-12-16",
+      "open": 3608.43,
+      "close": 3622.14,
+      "high": 3638.81,
+      "low": 3606.47,
+      "volume": 413067795.0,
       "amount": null,
       "amplitude_pct": null,
       "pct": null,
