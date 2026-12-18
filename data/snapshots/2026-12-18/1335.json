@@ -1,0 +1,1376 @@
+{
+  "snapshot_slot": "13:35",
+  "scheduled_time": "2026-12-18T13:35:00+08:00",
+  "captured_at": "2026-12-18T13:38:38+08:00",
+  "capture_lag_minutes": 3.64,
+  "market_data_fetched_at": "2026-12-18T13:38:38+08:00",
+  "market_data_date": "2026-12-18",
+  "counts": {
+    "expected": 27,
+    "received": 27,
+    "verified_2_sources": 6,
+    "single_source": 20,
+    "data_conflict": 1,
+    "failed": 0
+  },
+  "benchmarks": {
+    "sh": -0.14,
+    "sz": -0.81,
+    "cyb": -0.98,
+    "star50": 0.07
+  },
+  "etf_rank_by_pct": [
+    {
+      "code": "588200",
+      "name": "科创芯片ETF嘉实",
+      "price": 0.912,
+      "pct": 0.22,
+      "status": "data_conflict"
+    },
+    {
+      "code": "588000",
+      "name": "科创50ETF华夏",
+      "price": 1.416,
+      "pct": 0.0,
+      "status": "verified_2_sources"
+    },
+    {
+      "code": "516510",
+      "name": "云计算ETF易方达",
+      "price": 1.389,
+      "pct": -1.35,
+      "status": "verified_2_sources"
+    },
+    {
+      "code": "515880",
+      "name": "通信ETF国泰",
+      "price": 0.421,
+      "pct": -1.64,
+      "status": "verified_2_sources"
+    },
+    {
+      "code": "159381",
+      "name": "创业板人工智能ETF华夏",
+      "price": 0.802,
+      "pct": -1.72,
+      "status": "verified_2_sources"
+    },
+    {
+      "code": "562500",
+      "name": "机器人ETF华夏",
+      "price": 0.881,
+      "pct": -1.78,
+      "status": "verified_2_sources"
+    },
+    {
+      "code": "588230",
+      "name": "科创200ETF华泰柏瑞",
+      "price": 1.379,
+      "pct": -1.92,
+      "status": "verified_2_sources"
+    }
+  ],
+  "core_resonance": {
+    "159381": {
+      "etf_name": "创业板人工智能ETF华夏",
+      "theme": "AI_CPO_存储",
+      "member_count": 3,
+      "positive_count": 0,
+      "outperform_etf_count": 3,
+      "average_pct": -1.3633,
+      "members": [
+        {
+          "code": "300502",
+          "name": "新易盛",
+          "role": "holding",
+          "pct": -1.42,
+          "price": 199.19,
+          "status": "single_source"
+        },
+        {
+          "code": "300308",
+          "name": "中际旭创",
+          "role": "holding",
+          "pct": -1.17,
+          "price": 452.61,
+          "status": "single_source"
+        },
+        {
+          "code": "301308",
+          "name": "江波龙",
+          "role": "holding",
+          "pct": -1.5,
+          "price": 195.55,
+          "status": "single_source"
+        }
+      ]
+    },
+    "515880": {
+      "etf_name": "通信ETF国泰",
+      "theme": "通信_CPO",
+      "member_count": 3,
+      "positive_count": 0,
+      "outperform_etf_count": 3,
+      "average_pct": -1.1033,
+      "members": [
+        {
+          "code": "300502",
+          "name": "新易盛",
+          "role": "holding",
+          "pct": -1.42,
+          "price": 199.19,
+          "status": "single_source"
+        },
+        {
+          "code": "300308",
+          "name": "中际旭创",
+          "role": "holding",
+          "pct": -1.17,
+          "price": 452.61,
+          "status": "single_source"
+        },
+        {
+          "code": "601138",
+          "name": "工业富联",
+          "role": "holding",
+          "pct": -0.72,
+          "price": 38.4,
+          "status": "single_source"
+        }
+      ]
+    },
+    "562500": {
+      "etf_name": "机器人ETF华夏",
+      "theme": "机器人_自动化",
+      "member_count": 3,
+      "positive_count": 0,
+      "outperform_etf_count": 1,
+      "average_pct": -2.29,
+      "members": [
+        {
+          "code": "002008",
+          "name": "大族激光",
+          "role": "holding",
+          "pct": -2.92,
+          "price": 50.21,
+          "status": "single_source"
+        },
+        {
+          "code": "300124",
+          "name": "汇川技术",
+          "role": "holding",
+          "pct": -0.49,
+          "price": 56.69,
+          "status": "single_source"
+        },
+        {
+          "code": "002050",
+          "name": "三花智控",
+          "role": "holding",
+          "pct": -3.46,
+          "price": 34.29,
+          "status": "single_source"
+        }
+      ]
+    },
+    "516510": {
+      "etf_name": "云计算ETF易方达",
+      "theme": "云计算_AI算力",
+      "member_count": 3,
+      "positive_count": 0,
+      "outperform_etf_count": 3,
+      "average_pct": -0.9567,
+      "members": [
+        {
+          "code": "002230",
+          "name": "科大讯飞",
+          "role": "holding",
+          "pct": -1.34,
+          "price": 34.7,
+          "status": "single_source"
+        },
+        {
+          "code": "603019",
+          "name": "中科曙光",
+          "role": "holding",
+          "pct": -0.81,
+          "price": 80.53,
+          "status": "single_source"
+        },
+        {
+          "code": "000977",
+          "name": "浪潮信息",
+          "role": "holding",
+          "pct": -0.72,
+          "price": 46.89,
+          "status": "single_source"
+        }
+      ]
+    },
+    "588200": {
+      "etf_name": "科创芯片ETF",
+      "theme": "半导体_芯片",
+      "member_count": 3,
+      "positive_count": 1,
+      "outperform_etf_count": 1,
+      "average_pct": -0.0033,
+      "members": [
+        {
+          "code": "002371",
+          "name": "北方华创",
+          "role": "proxy",
+          "pct": 0.89,
+          "price": 552.33,
+          "status": "single_source"
+        },
+        {
+          "code": "600584",
+          "name": "长电科技",
+          "role": "proxy",
+          "pct": -0.34,
+          "price": 54.99,
+          "status": "single_source"
+        },
+        {
+          "code": "002156",
+          "name": "通富微电",
+          "role": "proxy",
+          "pct": -0.56,
+          "price": 42.39,
+          "status": "single_source"
+        }
+      ]
+    },
+    "588000": {
+      "etf_name": "科创50ETF",
+      "theme": "科创核心资产",
+      "member_count": 3,
+      "positive_count": 1,
+      "outperform_etf_count": 1,
+      "average_pct": -0.2133,
+      "members": [
+        {
+          "code": "002371",
+          "name": "北方华创",
+          "role": "proxy",
+          "pct": 0.89,
+          "price": 552.33,
+          "status": "single_source"
+        },
+        {
+          "code": "603019",
+          "name": "中科曙光",
+          "role": "proxy",
+          "pct": -0.81,
+          "price": 80.53,
+          "status": "single_source"
+        },
+        {
+          "code": "601138",
+          "name": "工业富联",
+          "role": "proxy",
+          "pct": -0.72,
+          "price": 38.4,
+          "status": "single_source"
+        }
+      ]
+    },
+    "588230": {
+      "etf_name": "科创200ETF",
+      "theme": "中小科创_高弹性科技",
+      "member_count": 3,
+      "positive_count": 0,
+      "outperform_etf_count": 0,
+      "average_pct": -3.5767,
+      "members": [
+        {
+          "code": "000988",
+          "name": "华工科技",
+          "role": "proxy",
+          "pct": -2.39,
+          "price": 67.52,
+          "status": "single_source"
+        },
+        {
+          "code": "002281",
+          "name": "光迅科技",
+          "role": "proxy",
+          "pct": -3.43,
+          "price": 103.23,
+          "status": "single_source"
+        },
+        {
+          "code": "300570",
+          "name": "太辰光",
+          "role": "proxy",
+          "pct": -4.91,
+          "price": 127.63,
+          "status": "single_source"
+        }
+      ]
+    }
+  },
+  "quotes": {
+    "159381": {
+      "code": "159381",
+      "name": "创业板人工智能ETF华夏",
+      "market": "SZ",
+      "kind": "etf",
+      "theme": "AI_CPO_存储",
+      "relations": [],
+      "source": "tencent",
+      "price": 0.802,
+      "pct": -1.72,
+      "change": -0.014,
+      "open": 0.832,
+      "high": 0.835,
+      "low": 0.801,
+      "prev_close": 0.816,
+      "volume_raw": 5188662.0,
+      "amount": 423450000.0,
+      "turnover_pct": 27.04,
+      "source_time": "2026-12-18T13:38:33+08:00",
+      "status": "verified_2_sources",
+      "crosscheck": {
+        "secondary_source": "eastmoney",
+        "secondary_price": 0.802,
+        "secondary_pct": -1.72,
+        "price_diff": 0.0,
+        "pct_diff": 0.0,
+        "secondary_source_time": "2026-12-18T13:38:36+08:00"
+      },
+      "source_date": "2026-12-18",
+      "derived": {
+        "from_low_pct": 0.1248,
+        "from_high_pct": -3.9521,
+        "gap_pct": 1.9608,
+        "range_position_pct": 2.9412,
+        "relative_to_sh": -1.58,
+        "relative_to_sz": -0.91,
+        "relative_to_cyb": -0.74,
+        "relative_to_star50": -1.79
+      }
+    },
+    "300502": {
+      "code": "300502",
+      "name": "新易盛",
+      "market": "SZ",
+      "kind": "stock",
+      "theme": null,
+      "relations": [
+        {
+          "parent_etf": "159381",
+          "parent_name": "创业板人工智能ETF华夏",
+          "role": "holding"
+        },
+        {
+          "parent_etf": "515880",
+          "parent_name": "通信ETF国泰",
+          "role": "holding"
+        }
+      ],
+      "source": "tencent",
+      "price": 199.19,
+      "pct": -1.42,
+      "change": -2.86,
+      "open": 207.98,
+      "high": 208.0,
+      "low": 198.88,
+      "prev_close": 202.05,
+      "volume_raw": 483831.0,
+      "amount": 9823980000.0,
+      "turnover_pct": 3.86,
+      "source_time": "2026-12-18T13:38:33+08:00",
+      "status": "single_source",
+      "crosscheck": null,
+      "source_date": "2026-12-18",
+      "derived": {
+        "from_low_pct": 0.1559,
+        "from_high_pct": -4.2356,
+        "gap_pct": 2.9349,
+        "range_position_pct": 3.3991,
+        "relative_to_sh": -1.28,
+        "relative_to_sz": -0.61,
+        "relative_to_cyb": -0.44,
+        "relative_to_star50": -1.49
+      }
+    },
+    "300308": {
+      "code": "300308",
+      "name": "中际旭创",
+      "market": "SZ",
+      "kind": "stock",
+      "theme": null,
+      "relations": [
+        {
+          "parent_etf": "159381",
+          "parent_name": "创业板人工智能ETF华夏",
+          "role": "holding"
+        },
+        {
+          "parent_etf": "515880",
+          "parent_name": "通信ETF国泰",
+          "role": "holding"
+        }
+      ],
+      "source": "tencent",
+      "price": 452.61,
+      "pct": -1.17,
+      "change": -5.38,
+      "open": 467.98,
+      "high": 471.0,
+      "low": 452.0,
+      "prev_close": 457.99,
+      "volume_raw": 282741.0,
+      "amount": 13058020000.0,
+      "turnover_pct": 2.56,
+      "source_time": "2026-12-18T13:38:33+08:00",
+      "status": "single_source",
+      "crosscheck": null,
+      "source_date": "2026-12-18",
+      "derived": {
+        "from_low_pct": 0.135,
+        "from_high_pct": -3.9045,
+        "gap_pct": 2.1813,
+        "range_position_pct": 3.2105,
+        "relative_to_sh": -1.03,
+        "relative_to_sz": -0.36,
+        "relative_to_cyb": -0.19,
+        "relative_to_star50": -1.24
+      }
+    },
+    "301308": {
+      "code": "301308",
+      "name": "江波龙",
+      "market": "SZ",
+      "kind": "stock",
+      "theme": null,
+      "relations": [
+        {
+          "parent_etf": "159381",
+          "parent_name": "创业板人工智能ETF华夏",
+          "role": "holding"
+        }
+      ],
+      "source": "tencent",
+      "price": 195.55,
+      "pct": -1.5,
+      "change": -2.98,
+      "open": 202.99,
+      "high": 203.5,
+      "low": 195.18,
+      "prev_close": 198.53,
+      "volume_raw": 59202.0,
+      "amount": 1180430000.0,
+      "turnover_pct": 2.1,
+      "source_time": "2026-12-18T13:38:30+08:00",
+      "status": "single_source",
+      "crosscheck": null,
+      "source_date": "2026-12-18",
+      "derived": {
+        "from_low_pct": 0.1896,
+        "from_high_pct": -3.9066,
+        "gap_pct": 2.2465,
+        "range_position_pct": 4.4471,
+        "relative_to_sh": -1.36,
+        "relative_to_sz": -0.69,
+        "relative_to_cyb": -0.52,
+        "relative_to_star50": -1.57
+      }
+    },
+    "515880": {
+      "code": "515880",
+      "name": "通信ETF国泰",
+      "market": "SH",
+      "kind": "etf",
+      "theme": "通信_CPO",
+      "relations": [],
+      "source": "tencent",
+      "price": 0.421,
+      "pct": -1.64,
+      "change": -0.007,
+      "open": 0.437,
+      "high": 0.439,
+      "low": 0.42,
+      "prev_close": 0.428,
+      "volume_raw": 57622618.0,
+      "amount": 2472030000.0,
+      "turnover_pct": 9.21,
+      "source_time": "2026-12-18T13:38:33+08:00",
+      "status": "verified_2_sources",
+      "crosscheck": {
+        "secondary_source": "eastmoney",
+        "secondary_price": 0.421,
+        "secondary_pct": -1.64,
+        "price_diff": 0.0,
+        "pct_diff": 0.0,
+        "secondary_source_time": "2026-12-18T13:38:36+08:00"
+      },
+      "source_date": "2026-12-18",
+      "derived": {
+        "from_low_pct": 0.2381,
+        "from_high_pct": -4.1002,
+        "gap_pct": 2.1028,
+        "range_position_pct": 5.2632,
+        "relative_to_sh": -1.5,
+        "relative_to_sz": -0.83,
+        "relative_to_cyb": -0.66,
+        "relative_to_star50": -1.71
+      }
+    },
+    "601138": {
+      "code": "601138",
+      "name": "工业富联",
+      "market": "SH",
+      "kind": "stock",
+      "theme": null,
+      "relations": [
+        {
+          "parent_etf": "515880",
+          "parent_name": "通信ETF国泰",
+          "role": "holding"
+        },
+        {
+          "parent_etf": "588000",
+          "parent_name": "科创50ETF",
+          "role": "proxy"
+        }
+      ],
+      "source": "tencent",
+      "price": 38.4,
+      "pct": -0.72,
+      "change": -0.28,
+      "open": 39.89,
+      "high": 39.96,
+      "low": 38.32,
+      "prev_close": 38.68,
+      "volume_raw": 858301.0,
+      "amount": 3346840000.0,
+      "turnover_pct": 0.43,
+      "source_time": "2026-12-18T13:38:31+08:00",
+      "status": "single_source",
+      "crosscheck": null,
+      "source_date": "2026-12-18",
+      "derived": {
+        "from_low_pct": 0.2088,
+        "from_high_pct": -3.9039,
+        "gap_pct": 3.1282,
+        "range_position_pct": 4.878,
+        "relative_to_sh": -0.58,
+        "relative_to_sz": 0.09,
+        "relative_to_cyb": 0.26,
+        "relative_to_star50": -0.79
+      }
+    },
+    "562500": {
+      "code": "562500",
+      "name": "机器人ETF华夏",
+      "market": "SH",
+      "kind": "etf",
+      "theme": "机器人_自动化",
+      "relations": [],
+      "source": "tencent",
+      "price": 0.881,
+      "pct": -1.78,
+      "change": -0.016,
+      "open": 0.903,
+      "high": 0.911,
+      "low": 0.878,
+      "prev_close": 0.897,
+      "volume_raw": 7999107.0,
+      "amount": 716820000.0,
+      "turnover_pct": 4.24,
+      "source_time": "2026-12-18T13:38:31+08:00",
+      "status": "verified_2_sources",
+      "crosscheck": {
+        "secondary_source": "eastmoney",
+        "secondary_price": 0.881,
+        "secondary_pct": -1.78,
+        "price_diff": 0.0,
+        "pct_diff": 0.0,
+        "secondary_source_time": "2026-12-18T13:38:37+08:00"
+      },
+      "source_date": "2026-12-18",
+      "derived": {
+        "from_low_pct": 0.3417,
+        "from_high_pct": -3.2931,
+        "gap_pct": 0.6689,
+        "range_position_pct": 9.0909,
+        "relative_to_sh": -1.64,
+        "relative_to_sz": -0.97,
+        "relative_to_cyb": -0.8,
+        "relative_to_star50": -1.85
+      }
+    },
+    "002008": {
+      "code": "002008",
+      "name": "大族激光",
+      "market": "SZ",
+      "kind": "stock",
+      "theme": null,
+      "relations": [
+        {
+          "parent_etf": "562500",
+          "parent_name": "机器人ETF华夏",
+          "role": "holding"
+        }
+      ],
+      "source": "tencent",
+      "price": 50.21,
+      "pct": -2.92,
+      "change": -1.51,
+      "open": 52.64,
+      "high": 52.75,
+      "low": 50.06,
+      "prev_close": 51.72,
+      "volume_raw": 283691.0,
+      "amount": 1458110000.0,
+      "turnover_pct": 2.97,
+      "source_time": "2026-12-18T13:38:33+08:00",
+      "status": "single_source",
+      "crosscheck": null,
+      "source_date": "2026-12-18",
+      "derived": {
+        "from_low_pct": 0.2996,
+        "from_high_pct": -4.8152,
+        "gap_pct": 1.7788,
+        "range_position_pct": 5.5762,
+        "relative_to_sh": -2.78,
+        "relative_to_sz": -2.11,
+        "relative_to_cyb": -1.94,
+        "relative_to_star50": -2.99
+      }
+    },
+    "300124": {
+      "code": "300124",
+      "name": "汇川技术",
+      "market": "SZ",
+      "kind": "stock",
+      "theme": null,
+      "relations": [
+        {
+          "parent_etf": "562500",
+          "parent_name": "机器人ETF华夏",
+          "role": "holding"
+        }
+      ],
+      "source": "tencent",
+      "price": 56.69,
+      "pct": -0.49,
+      "change": -0.28,
+      "open": 56.99,
+      "high": 57.49,
+      "low": 56.48,
+      "prev_close": 56.97,
+      "volume_raw": 137640.0,
+      "amount": 784250000.0,
+      "turnover_pct": 0.57,
+      "source_time": "2026-12-18T13:38:33+08:00",
+      "status": "single_source",
+      "crosscheck": null,
+      "source_date": "2026-12-18",
+      "derived": {
+        "from_low_pct": 0.3718,
+        "from_high_pct": -1.3915,
+        "gap_pct": 0.0351,
+        "range_position_pct": 20.7921,
+        "relative_to_sh": -0.35,
+        "relative_to_sz": 0.32,
+        "relative_to_cyb": 0.49,
+        "relative_to_star50": -0.56
+      }
+    },
+    "002050": {
+      "code": "002050",
+      "name": "三花智控",
+      "market": "SZ",
+      "kind": "stock",
+      "theme": null,
+      "relations": [
+        {
+          "parent_etf": "562500",
+          "parent_name": "机器人ETF华夏",
+          "role": "holding"
+        }
+      ],
+      "source": "tencent",
+      "price": 34.29,
+      "pct": -3.46,
+      "change": -1.23,
+      "open": 35.92,
+      "high": 36.05,
+      "low": 34.16,
+      "prev_close": 35.52,
+      "volume_raw": 581877.0,
+      "amount": 2044170000.0,
+      "turnover_pct": 1.58,
+      "source_time": "2026-12-18T13:38:33+08:00",
+      "status": "single_source",
+      "crosscheck": null,
+      "source_date": "2026-12-18",
+      "derived": {
+        "from_low_pct": 0.3806,
+        "from_high_pct": -4.8821,
+        "gap_pct": 1.1261,
+        "range_position_pct": 6.8783,
+        "relative_to_sh": -3.32,
+        "relative_to_sz": -2.65,
+        "relative_to_cyb": -2.48,
+        "relative_to_star50": -3.53
+      }
+    },
+    "516510": {
+      "code": "516510",
+      "name": "云计算ETF易方达",
+      "market": "SH",
+      "kind": "etf",
+      "theme": "云计算_AI算力",
+      "relations": [],
+      "source": "tencent",
+      "price": 1.389,
+      "pct": -1.35,
+      "change": -0.019,
+      "open": 1.425,
+      "high": 1.429,
+      "low": 1.388,
+      "prev_close": 1.408,
+      "volume_raw": 354610.0,
+      "amount": 49970000.0,
+      "turnover_pct": 2.06,
+      "source_time": "2026-12-18T13:38:34+08:00",
+      "status": "verified_2_sources",
+      "crosscheck": {
+        "secondary_source": "eastmoney",
+        "secondary_price": 1.389,
+        "secondary_pct": -1.35,
+        "price_diff": 0.0,
+        "pct_diff": 0.0,
+        "secondary_source_time": "2026-12-18T13:38:37+08:00"
+      },
+      "source_date": "2026-12-18",
+      "derived": {
+        "from_low_pct": 0.072,
+        "from_high_pct": -2.7992,
+        "gap_pct": 1.2074,
+        "range_position_pct": 2.439,
+        "relative_to_sh": -1.21,
+        "relative_to_sz": -0.54,
+        "relative_to_cyb": -0.37,
+        "relative_to_star50": -1.42
+      }
+    },
+    "002230": {
+      "code": "002230",
+      "name": "科大讯飞",
+      "market": "SZ",
+      "kind": "stock",
+      "theme": null,
+      "relations": [
+        {
+          "parent_etf": "516510",
+          "parent_name": "云计算ETF易方达",
+          "role": "holding"
+        }
+      ],
+      "source": "tencent",
+      "price": 34.7,
+      "pct": -1.34,
+      "change": -0.47,
+      "open": 35.4,
+      "high": 35.49,
+      "low": 34.67,
+      "prev_close": 35.17,
+      "volume_raw": 137442.0,
+      "amount": 482290000.0,
+      "turnover_pct": 0.6,
+      "source_time": "2026-12-18T13:38:33+08:00",
+      "status": "single_source",
+      "crosscheck": null,
+      "source_date": "2026-12-18",
+      "derived": {
+        "from_low_pct": 0.0865,
+        "from_high_pct": -2.226,
+        "gap_pct": 0.654,
+        "range_position_pct": 3.6585,
+        "relative_to_sh": -1.2,
+        "relative_to_sz": -0.53,
+        "relative_to_cyb": -0.36,
+        "relative_to_star50": -1.41
+      }
+    },
+    "603019": {
+      "code": "603019",
+      "name": "中科曙光",
+      "market": "SH",
+      "kind": "stock",
+      "theme": null,
+      "relations": [
+        {
+          "parent_etf": "516510",
+          "parent_name": "云计算ETF易方达",
+          "role": "holding"
+        },
+        {
+          "parent_etf": "588000",
+          "parent_name": "科创50ETF",
+          "role": "proxy"
+        }
+      ],
+      "source": "tencent",
+      "price": 80.53,
+      "pct": -0.81,
+      "change": -0.66,
+      "open": 81.8,
+      "high": 82.09,
+      "low": 80.4,
+      "prev_close": 81.19,
+      "volume_raw": 94968.0,
+      "amount": 772120000.0,
+      "turnover_pct": 0.65,
+      "source_time": "2026-12-18T13:38:33+08:00",
+      "status": "single_source",
+      "crosscheck": null,
+      "source_date": "2026-12-18",
+      "derived": {
+        "from_low_pct": 0.1617,
+        "from_high_pct": -1.9004,
+        "gap_pct": 0.7513,
+        "range_position_pct": 7.6923,
+        "relative_to_sh": -0.67,
+        "relative_to_sz": 0.0,
+        "relative_to_cyb": 0.17,
+        "relative_to_star50": -0.88
+      }
+    },
+    "000977": {
+      "code": "000977",
+      "name": "浪潮信息",
+      "market": "SZ",
+      "kind": "stock",
+      "theme": null,
+      "relations": [
+        {
+          "parent_etf": "516510",
+          "parent_name": "云计算ETF易方达",
+          "role": "holding"
+        }
+      ],
+      "source": "tencent",
+      "price": 46.89,
+      "pct": -0.72,
+      "change": -0.34,
+      "open": 48.74,
+      "high": 48.74,
+      "low": 46.8,
+      "prev_close": 47.23,
+      "volume_raw": 211336.0,
+      "amount": 1007040000.0,
+      "turnover_pct": 1.44,
+      "source_time": "2026-12-18T13:38:33+08:00",
+      "status": "single_source",
+      "crosscheck": null,
+      "source_date": "2026-12-18",
+      "derived": {
+        "from_low_pct": 0.1923,
+        "from_high_pct": -3.7957,
+        "gap_pct": 3.1971,
+        "range_position_pct": 4.6392,
+        "relative_to_sh": -0.58,
+        "relative_to_sz": 0.09,
+        "relative_to_cyb": 0.26,
+        "relative_to_star50": -0.79
+      }
+    },
+    "588200": {
+      "code": "588200",
+      "name": "科创芯片ETF嘉实",
+      "market": "SH",
+      "kind": "etf",
+      "theme": "半导体_芯片",
+      "relations": [],
+      "source": "tencent",
+      "price": 0.912,
+      "pct": 0.22,
+      "change": 0.002,
+      "open": 0.922,
+      "high": 0.931,
+      "low": 0.91,
+      "prev_close": 0.91,
+      "volume_raw": 14687516.0,
+      "amount": 1353360000.0,
+      "turnover_pct": 3.19,
+      "source_time": "2026-12-18T13:38:32+08:00",
+      "status": "data_conflict",
+      "crosscheck": {
+        "secondary_source": "eastmoney",
+        "secondary_price": 0.911,
+        "secondary_pct": 0.11,
+        "price_diff": 0.001,
+        "pct_diff": 0.11,
+        "secondary_source_time": "2026-12-18T13:38:35+08:00"
+      },
+      "source_date": "2026-12-18",
+      "derived": {
+        "from_low_pct": 0.2198,
+        "from_high_pct": -2.0408,
+        "gap_pct": 1.3187,
+        "range_position_pct": 9.5238,
+        "relative_to_sh": 0.36,
+        "relative_to_sz": 1.03,
+        "relative_to_cyb": 1.2,
+        "relative_to_star50": 0.15
+      }
+    },
+    "002371": {
+      "code": "002371",
+      "name": "北方华创",
+      "market": "SZ",
+      "kind": "stock",
+      "theme": null,
+      "relations": [
+        {
+          "parent_etf": "588200",
+          "parent_name": "科创芯片ETF",
+          "role": "proxy"
+        },
+        {
+          "parent_etf": "588000",
+          "parent_name": "科创50ETF",
+          "role": "proxy"
+        }
+      ],
+      "source": "tencent",
+      "price": 552.33,
+      "pct": 0.89,
+      "change": 4.86,
+      "open": 554.1,
+      "high": 570.95,
+      "low": 551.55,
+      "prev_close": 547.47,
+      "volume_raw": 62778.0,
+      "amount": 3524020000.0,
+      "turnover_pct": 0.86,
+      "source_time": "2026-12-18T13:38:33+08:00",
+      "status": "single_source",
+      "crosscheck": null,
+      "source_date": "2026-12-18",
+      "derived": {
+        "from_low_pct": 0.1414,
+        "from_high_pct": -3.2612,
+        "gap_pct": 1.211,
+        "range_position_pct": 4.0206,
+        "relative_to_sh": 1.03,
+        "relative_to_sz": 1.7,
+        "relative_to_cyb": 1.87,
+        "relative_to_star50": 0.82
+      }
+    },
+    "600584": {
+      "code": "600584",
+      "name": "长电科技",
+      "market": "SH",
+      "kind": "stock",
+      "theme": null,
+      "relations": [
+        {
+          "parent_etf": "588200",
+          "parent_name": "科创芯片ETF",
+          "role": "proxy"
+        }
+      ],
+      "source": "tencent",
+      "price": 54.99,
+      "pct": -0.34,
+      "change": -0.19,
+      "open": 56.0,
+      "high": 56.27,
+      "low": 54.8,
+      "prev_close": 55.18,
+      "volume_raw": 309841.0,
+      "amount": 1723450000.0,
+      "turnover_pct": 1.73,
+      "source_time": "2026-12-18T13:38:31+08:00",
+      "status": "single_source",
+      "crosscheck": null,
+      "source_date": "2026-12-18",
+      "derived": {
+        "from_low_pct": 0.3467,
+        "from_high_pct": -2.2747,
+        "gap_pct": 1.486,
+        "range_position_pct": 12.9252,
+        "relative_to_sh": -0.2,
+        "relative_to_sz": 0.47,
+        "relative_to_cyb": 0.64,
+        "relative_to_star50": -0.41
+      }
+    },
+    "002156": {
+      "code": "002156",
+      "name": "通富微电",
+      "market": "SZ",
+      "kind": "stock",
+      "theme": null,
+      "relations": [
+        {
+          "parent_etf": "588200",
+          "parent_name": "科创芯片ETF",
+          "role": "proxy"
+        }
+      ],
+      "source": "tencent",
+      "price": 42.39,
+      "pct": -0.56,
+      "change": -0.24,
+      "open": 43.6,
+      "high": 43.67,
+      "low": 42.3,
+      "prev_close": 42.63,
+      "volume_raw": 276097.0,
+      "amount": 1188720000.0,
+      "turnover_pct": 1.82,
+      "source_time": "2026-12-18T13:38:33+08:00",
+      "status": "single_source",
+      "crosscheck": null,
+      "source_date": "2026-12-18",
+      "derived": {
+        "from_low_pct": 0.2128,
+        "from_high_pct": -2.9311,
+        "gap_pct": 2.2754,
+        "range_position_pct": 6.5693,
+        "relative_to_sh": -0.42,
+        "relative_to_sz": 0.25,
+        "relative_to_cyb": 0.42,
+        "relative_to_star50": -0.63
+      }
+    },
+    "588000": {
+      "code": "588000",
+      "name": "科创50ETF华夏",
+      "market": "SH",
+      "kind": "etf",
+      "theme": "科创核心资产",
+      "relations": [],
+      "source": "tencent",
+      "price": 1.416,
+      "pct": 0.0,
+      "change": 0.0,
+      "open": 1.43,
+      "high": 1.441,
+      "low": 1.414,
+      "prev_close": 1.416,
+      "volume_raw": 32283294.0,
+      "amount": 4611020000.0,
+      "turnover_pct": 3.04,
+      "source_time": "2026-12-18T13:38:33+08:00",
+      "status": "verified_2_sources",
+      "crosscheck": {
+        "secondary_source": "eastmoney",
+        "secondary_price": 1.416,
+        "secondary_pct": 0.0,
+        "price_diff": 0.0,
+        "pct_diff": 0.0,
+        "secondary_source_time": "2026-12-18T13:38:36+08:00"
+      },
+      "source_date": "2026-12-18",
+      "derived": {
+        "from_low_pct": 0.1414,
+        "from_high_pct": -1.7349,
+        "gap_pct": 0.9887,
+        "range_position_pct": 7.4074,
+        "relative_to_sh": 0.14,
+        "relative_to_sz": 0.81,
+        "relative_to_cyb": 0.98,
+        "relative_to_star50": -0.07
+      }
+    },
+    "588230": {
+      "code": "588230",
+      "name": "科创200ETF华泰柏瑞",
+      "market": "SH",
+      "kind": "etf",
+      "theme": "中小科创_高弹性科技",
+      "relations": [],
+      "source": "tencent",
+      "price": 1.379,
+      "pct": -1.92,
+      "change": -0.027,
+      "open": 1.424,
+      "high": 1.428,
+      "low": 1.377,
+      "prev_close": 1.406,
+      "volume_raw": 446899.0,
+      "amount": 62780000.0,
+      "turnover_pct": 4.49,
+      "source_time": "2026-12-18T13:38:33+08:00",
+      "status": "verified_2_sources",
+      "crosscheck": {
+        "secondary_source": "eastmoney",
+        "secondary_price": 1.379,
+        "secondary_pct": -1.92,
+        "price_diff": 0.0,
+        "pct_diff": 0.0,
+        "secondary_source_time": "2026-12-18T13:38:36+08:00"
+      },
+      "source_date": "2026-12-18",
+      "derived": {
+        "from_low_pct": 0.1452,
+        "from_high_pct": -3.4314,
+        "gap_pct": 1.2802,
+        "range_position_pct": 3.9216,
+        "relative_to_sh": -1.78,
+        "relative_to_sz": -1.11,
+        "relative_to_cyb": -0.94,
+        "relative_to_star50": -1.99
+      }
+    },
+    "000988": {
+      "code": "000988",
+      "name": "华工科技",
+      "market": "SZ",
+      "kind": "stock",
+      "theme": null,
+      "relations": [
+        {
+          "parent_etf": "588230",
+          "parent_name": "科创200ETF",
+          "role": "proxy"
+        }
+      ],
+      "source": "tencent",
+      "price": 67.52,
+      "pct": -2.39,
+      "change": -1.65,
+      "open": 70.25,
+      "high": 70.36,
+      "low": 67.4,
+      "prev_close": 69.17,
+      "volume_raw": 214452.0,
+      "amount": 1478300000.0,
+      "turnover_pct": 2.13,
+      "source_time": "2026-12-18T13:38:33+08:00",
+      "status": "single_source",
+      "crosscheck": null,
+      "source_date": "2026-12-18",
+      "derived": {
+        "from_low_pct": 0.178,
+        "from_high_pct": -4.0364,
+        "gap_pct": 1.5614,
+        "range_position_pct": 4.0541,
+        "relative_to_sh": -2.25,
+        "relative_to_sz": -1.58,
+        "relative_to_cyb": -1.41,
+        "relative_to_star50": -2.46
+      }
+    },
+    "002281": {
+      "code": "002281",
+      "name": "光迅科技",
+      "market": "SZ",
+      "kind": "stock",
+      "theme": null,
+      "relations": [
+        {
+          "parent_etf": "588230",
+          "parent_name": "科创200ETF",
+          "role": "proxy"
+        }
+      ],
+      "source": "tencent",
+      "price": 103.23,
+      "pct": -3.43,
+      "change": -3.67,
+      "open": 109.5,
+      "high": 110.0,
+      "low": 103.0,
+      "prev_close": 106.9,
+      "volume_raw": 340774.0,
+      "amount": 3604330000.0,
+      "turnover_pct": 4.34,
+      "source_time": "2026-12-18T13:38:33+08:00",
+      "status": "single_source",
+      "crosscheck": null,
+      "source_date": "2026-12-18",
+      "derived": {
+        "from_low_pct": 0.2233,
+        "from_high_pct": -6.1545,
+        "gap_pct": 2.4322,
+        "range_position_pct": 3.2857,
+        "relative_to_sh": -3.29,
+        "relative_to_sz": -2.62,
+        "relative_to_cyb": -2.45,
+        "relative_to_star50": -3.5
+      }
+    },
+    "300570": {
+      "code": "300570",
+      "name": "太辰光",
+      "market": "SZ",
+      "kind": "stock",
+      "theme": null,
+      "relations": [
+        {
+          "parent_etf": "588230",
+          "parent_name": "科创200ETF",
+          "role": "proxy"
+        }
+      ],
+      "source": "tencent",
+      "price": 127.63,
+      "pct": -4.91,
+      "change": -6.59,
+      "open": 138.51,
+      "high": 139.74,
+      "low": 127.01,
+      "prev_close": 134.22,
+      "volume_raw": 187578.0,
+      "amount": 2445510000.0,
+      "turnover_pct": 9.83,
+      "source_time": "2026-12-18T13:38:33+08:00",
+      "status": "single_source",
+      "crosscheck": null,
+      "source_date": "2026-12-18",
+      "derived": {
+        "from_low_pct": 0.4882,
+        "from_high_pct": -8.6661,
+        "gap_pct": 3.1962,
+        "range_position_pct": 4.8704,
+        "relative_to_sh": -4.77,
+        "relative_to_sz": -4.1,
+        "relative_to_cyb": -3.93,
+        "relative_to_star50": -4.98
+      }
+    },
+    "000001": {
+      "code": "000001",
+      "name": "上证指数",
+      "market": "SH",
+      "kind": "index",
+      "theme": "benchmark",
+      "relations": [],
+      "source": "tencent",
+      "price": 3611.13,
+      "pct": -0.14,
+      "change": -4.91,
+      "open": 3625.95,
+      "high": 3641.24,
+      "low": 3607.99,
+      "prev_close": 3616.04,
+      "volume_raw": 308674968.0,
+      "amount": 449122980000.0,
+      "turnover_pct": 0.63,
+      "source_time": "2026-12-18T13:38:33+08:00",
+      "status": "single_source",
+      "crosscheck": null,
+      "source_date": "2026-12-18",
+      "derived": {
+        "from_low_pct": 0.087,
+        "from_high_pct": -0.8269,
+        "gap_pct": 0.2741,
+        "range_position_pct": 9.4436,
+        "relative_to_sh": 0.0,
+        "relative_to_sz": 0.67,
+        "relative_to_cyb": 0.84,
+        "relative_to_star50": -0.21
+      }
+    },
+    "399001": {
+      "code": "399001",
+      "name": "深证成指",
+      "market": "SZ",
+      "kind": "index",
+      "theme": "benchmark",
+      "relations": [],
+      "source": "tencent",
+      "price": 10725.38,
+      "pct": -0.81,
+      "change": -87.85,
+      "open": 10909.47,
+      "high": 10917.91,
+      "low": 10712.68,
+      "prev_close": 10813.23,
+      "volume_raw": 395749351.0,
+      "amount": 546220800000.0,
+      "turnover_pct": 1.6,
+      "source_time": "2026-12-18T13:38:30+08:00",
+      "status": "single_source",
+      "crosscheck": null,
+      "source_date": "2026-12-18",
+      "derived": {
+        "from_low_pct": 0.1186,
+        "from_high_pct": -1.7634,
+        "gap_pct": 0.89,
+        "range_position_pct": 6.1882,
+        "relative_to_sh": -0.67,
+        "relative_to_sz": 0.0,
+        "relative_to_cyb": 0.17,
+        "relative_to_star50": -0.88
+      }
+    },
+    "399006": {
+      "code": "399006",
+      "name": "创业板指",
+      "market": "SZ",
+      "kind": "index",
+      "theme": "benchmark",
+      "relations": [],
+      "source": "tencent",
+      "price": 2343.22,
+      "pct": -0.98,
+      "change": -23.25,
+      "open": 2397.66,
+      "high": 2397.76,
+      "low": 2339.83,
+      "prev_close": 2366.47,
+      "volume_raw": 111895726.0,
+      "amount": 250470140000.0,
+      "turnover_pct": 2.05,
+      "source_time": "2026-12-18T13:38:30+08:00",
+      "status": "single_source",
+      "crosscheck": null,
+      "source_date": "2026-12-18",
+      "derived": {
+        "from_low_pct": 0.1449,
+        "from_high_pct": -2.2746,
+        "gap_pct": 1.318,
+        "range_position_pct": 5.8519,
+        "relative_to_sh": -0.84,
+        "relative_to_sz": -0.17,
+        "relative_to_cyb": 0.0,
+        "relative_to_star50": -1.05
+      }
+    },
+    "000688": {
+      "code": "000688",
+      "name": "科创50",
+      "market": "SH",
+      "kind": "index",
+      "theme": "benchmark",
+      "relations": [],
+      "source": "tencent",
+      "price": 1341.05,
+      "pct": 0.07,
+      "change": 0.93,
+      "open": 1355.61,
+      "high": 1365.13,
+      "low": 1339.18,
+      "prev_close": 1340.12,
+      "volume_raw": 7888054.0,
+      "amount": 60468720000.0,
+      "turnover_pct": 1.08,
+      "source_time": "2026-12-18T13:38:33+08:00",
+      "status": "single_source",
+      "crosscheck": null,
+      "source_date": "2026-12-18",
+      "derived": {
+        "from_low_pct": 0.1396,
+        "from_high_pct": -1.7639,
+        "gap_pct": 1.1559,
+        "range_position_pct": 7.2062,
+        "relative_to_sh": 0.21,
+        "relative_to_sz": 0.88,
+        "relative_to_cyb": 1.05,
+        "relative_to_star50": 0.0
+      }
+    }
+  }
+}
