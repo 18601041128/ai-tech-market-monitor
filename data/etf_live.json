@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "timezone": "Asia/Shanghai",
-  "fetched_at": "2026-12-22T15:52:12+08:00",
+  "fetched_at": "2026-12-22T16:44:49+08:00",
   "trading_date": "2026-12-22",
-  "runtime_seconds": 3.18,
+  "runtime_seconds": 4.36,
   "counts": {
     "expected": 27,
     "received": 27,
@@ -31,7 +31,7 @@
       "volume_raw": 6356248.0,
       "amount": 502090000.0,
       "turnover_pct": 33.22,
-      "source_time": "2026-12-22T15:51:30+08:00",
+      "source_time": "2026-12-22T16:14:30+08:00",
       "status": "verified_2_sources",
       "crosscheck": {
         "secondary_source": "eastmoney",
@@ -72,7 +72,7 @@
       "volume_raw": 920353.0,
       "amount": 16910330000.0,
       "turnover_pct": 7.34,
-      "source_time": "2026-12-22T15:52:00+08:00",
+      "source_time": "2026-12-22T16:14:15+08:00",
       "status": "single_source",
       "crosscheck": null,
       "source_date": "2026-12-22"
@@ -106,7 +106,7 @@
       "volume_raw": 421517.0,
       "amount": 17766360000.0,
       "turnover_pct": 3.82,
-      "source_time": "2026-12-22T15:51:45+08:00",
+      "source_time": "2026-12-22T16:14:45+08:00",
       "status": "single_source",
       "crosscheck": null,
       "source_date": "2026-12-22"
@@ -135,7 +135,7 @@
       "volume_raw": 93942.0,
       "amount": 1771320000.0,
       "turnover_pct": 3.33,
-      "source_time": "2026-12-22T15:51:51+08:00",
+      "source_time": "2026-12-22T16:14:51+08:00",
       "status": "single_source",
       "crosscheck": null,
       "source_date": "2026-12-22"
@@ -158,7 +158,7 @@
       "volume_raw": 73848406.0,
       "amount": 2999910000.0,
       "turnover_pct": 12.21,
-      "source_time": "2026-12-22T15:51:47+08:00",
+      "source_time": "2026-12-22T16:14:47+08:00",
       "status": "verified_2_sources",
       "crosscheck": {
         "secondary_source": "eastmoney",
@@ -166,7 +166,7 @@
         "secondary_pct": -7.09,
         "price_diff": 0.0,
         "pct_diff": 0.0,
-        "secondary_source_time": "2026-12-22T15:51:47+08:00"
+        "secondary_source_time": "2026-12-22T16:11:47+08:00"
       },
       "source_date": "2026-12-22"
     },
@@ -199,7 +199,7 @@
       "volume_raw": 991109.0,
       "amount": 3785550000.0,
       "turnover_pct": 0.5,
-      "source_time": "2026-12-22T15:51:59+08:00",
+      "source_time": "2026-12-22T16:14:59+08:00",
       "status": "single_source",
       "crosscheck": null,
       "source_date": "2026-12-22"
@@ -222,7 +222,7 @@
       "volume_raw": 9073444.0,
       "amount": 827840000.0,
       "turnover_pct": 4.91,
-      "source_time": "2026-12-22T15:51:52+08:00",
+      "source_time": "2026-12-22T16:14:52+08:00",
       "status": "verified_2_sources",
       "crosscheck": {
         "secondary_source": "eastmoney",
@@ -230,7 +230,7 @@
         "secondary_pct": -0.77,
         "price_diff": 0.0,
         "pct_diff": 0.0,
-        "secondary_source_time": "2026-12-22T15:51:52+08:00"
+        "secondary_source_time": "2026-12-22T16:11:52+08:00"
       },
       "source_date": "2026-12-22"
     },
@@ -258,7 +258,7 @@
       "volume_raw": 457512.0,
       "amount": 2198060000.0,
       "turnover_pct": 4.78,
-      "source_time": "2026-12-22T15:52:00+08:00",
+      "source_time": "2026-12-22T16:15:00+08:00",
       "status": "single_source",
       "crosscheck": null,
       "source_date": "2026-12-22"
@@ -287,7 +287,7 @@
       "volume_raw": 273913.0,
       "amount": 1589030000.0,
       "turnover_pct": 1.13,
-      "source_time": "2026-12-22T15:51:30+08:00",
+      "source_time": "2026-12-22T16:14:30+08:00",
       "status": "single_source",
       "crosscheck": null,
       "source_date": "2026-12-22"
@@ -316,7 +316,7 @@
       "volume_raw": 669234.0,
       "amount": 2385720000.0,
       "turnover_pct": 1.81,
-      "source_time": "2026-12-22T15:52:00+08:00",
+      "source_time": "2026-12-22T16:15:00+08:00",
       "status": "single_source",
       "crosscheck": null,
       "source_date": "2026-12-22"
@@ -339,7 +339,7 @@
       "volume_raw": 1009971.0,
       "amount": 143420000.0,
       "turnover_pct": 5.92,
-      "source_time": "2026-12-22T15:52:05+08:00",
+      "source_time": "2026-12-22T16:14:35+08:00",
       "status": "verified_2_sources",
       "crosscheck": {
         "secondary_source": "eastmoney",
@@ -347,7 +347,7 @@
         "secondary_pct": -3.23,
         "price_diff": 0.0,
         "pct_diff": 0.0,
-        "secondary_source_time": "2026-12-22T15:52:05+08:00"
+        "secondary_source_time": "2026-12-22T16:11:35+08:00"
       },
       "source_date": "2026-12-22"
     },
@@ -375,7 +375,7 @@
       "volume_raw": 375659.0,
       "amount": 1378410000.0,
       "turnover_pct": 1.65,
-      "source_time": "2026-12-22T15:51:45+08:00",
+      "source_time": "2026-12-22T16:14:45+08:00",
       "status": "single_source",
       "crosscheck": null,
       "source_date": "2026-12-22"
@@ -409,7 +409,7 @@
       "volume_raw": 225962.0,
       "amount": 1776940000.0,
       "turnover_pct": 1.55,
-      "source_time": "2026-12-22T15:51:50+08:00",
+      "source_time": "2026-12-22T16:14:50+08:00",
       "status": "single_source",
       "crosscheck": null,
       "source_date": "2026-12-22"
@@ -438,7 +438,7 @@
       "volume_raw": 357000.0,
       "amount": 1647220000.0,
       "turnover_pct": 2.43,
-      "source_time": "2026-12-22T15:52:00+08:00",
+      "source_time": "2026-12-22T16:15:00+08:00",
       "status": "single_source",
       "crosscheck": null,
       "source_date": "2026-12-22"
@@ -461,7 +461,7 @@
       "volume_raw": 30690555.0,
       "amount": 2702350000.0,
       "turnover_pct": 6.6,
-      "source_time": "2026-12-22T15:52:03+08:00",
+      "source_time": "2026-12-22T16:14:39+08:00",
       "status": "verified_2_sources",
       "crosscheck": {
         "secondary_source": "eastmoney",
@@ -469,7 +469,7 @@
         "secondary_pct": -4.99,
         "price_diff": 0.0,
         "pct_diff": 0.0,
-        "secondary_source_time": "2026-12-22T15:52:09+08:00"
+        "secondary_source_time": "2026-12-22T16:11:39+08:00"
       },
       "source_date": "2026-12-22"
     },
@@ -502,7 +502,7 @@
       "volume_raw": 103057.0,
       "amount": 5587490000.0,
       "turnover_pct": 1.42,
-      "source_time": "2026-12-22T15:51:36+08:00",
+      "source_time": "2026-12-22T16:14:36+08:00",
       "status": "single_source",
       "crosscheck": null,
       "source_date": "2026-12-22"
@@ -531,7 +531,7 @@
       "volume_raw": 567533.0,
       "amount": 3020480000.0,
       "turnover_pct": 3.17,
-      "source_time": "2026-12-22T15:52:06+08:00",
+      "source_time": "2026-12-22T16:14:46+08:00",
       "status": "single_source",
       "crosscheck": null,
       "source_date": "2026-12-22"
@@ -560,7 +560,7 @@
       "volume_raw": 450648.0,
       "amount": 1849520000.0,
       "turnover_pct": 2.97,
-      "source_time": "2026-12-22T15:52:09+08:00",
+      "source_time": "2026-12-22T16:14:30+08:00",
       "status": "single_source",
       "crosscheck": null,
       "source_date": "2026-12-22"
@@ -583,7 +583,7 @@
       "volume_raw": 68616476.0,
       "amount": 9469600000.0,
       "turnover_pct": 6.38,
-      "source_time": "2026-12-22T15:52:02+08:00",
+      "source_time": "2026-12-22T16:14:54+08:00",
       "status": "verified_2_sources",
       "crosscheck": {
         "secondary_source": "eastmoney",
@@ -591,7 +591,7 @@
         "secondary_pct": -3.91,
         "price_diff": 0.0,
         "pct_diff": 0.0,
-        "secondary_source_time": "2026-12-22T15:51:54+08:00"
+        "secondary_source_time": "2026-12-22T16:11:54+08:00"
       },
       "source_date": "2026-12-22"
     },
@@ -613,7 +613,7 @@
       "volume_raw": 784197.0,
       "amount": 110260000.0,
       "turnover_pct": 7.97,
-      "source_time": "2026-12-22T15:52:05+08:00",
+      "source_time": "2026-12-22T16:14:42+08:00",
       "status": "verified_2_sources",
       "crosscheck": {
         "secondary_source": "eastmoney",
@@ -621,7 +621,7 @@
         "secondary_pct": -2.89,
         "price_diff": 0.0,
         "pct_diff": 0.0,
-        "secondary_source_time": "2026-12-22T15:52:05+08:00"
+        "secondary_source_time": "2026-12-22T16:11:35+08:00"
       },
       "source_date": "2026-12-22"
     },
@@ -649,7 +649,7 @@
       "volume_raw": 341144.0,
       "amount": 2211700000.0,
       "turnover_pct": 3.39,
-      "source_time": "2026-12-22T15:51:45+08:00",
+      "source_time": "2026-12-22T16:14:45+08:00",
       "status": "single_source",
       "crosscheck": null,
       "source_date": "2026-12-22"
@@ -678,7 +678,7 @@
       "volume_raw": 412240.0,
       "amount": 3994260000.0,
       "turnover_pct": 5.24,
-      "source_time": "2026-12-22T15:52:06+08:00",
+      "source_time": "2026-12-22T16:14:30+08:00",
       "status": "single_source",
       "crosscheck": null,
       "source_date": "2026-12-22"
@@ -707,7 +707,7 @@
       "volume_raw": 214812.0,
       "amount": 2522980000.0,
       "turnover_pct": 11.26,
-      "source_time": "2026-12-22T15:51:51+08:00",
+      "source_time": "2026-12-22T16:14:51+08:00",
       "status": "single_source",
       "crosscheck": null,
       "source_date": "2026-12-22"
@@ -730,7 +730,7 @@
       "volume_raw": 409394689.0,
       "amount": 644187410000.0,
       "turnover_pct": 0.84,
-      "source_time": "2026-12-22T15:51:27+08:00",
+      "source_time": "2026-12-22T16:14:27+08:00",
       "status": "single_source",
       "crosscheck": null,
       "source_date": "2026-12-22"
@@ -753,7 +753,7 @@
       "volume_raw": 539738464.0,
       "amount": 789826340000.0,
       "turnover_pct": 2.18,
-      "source_time": "2026-12-22T15:51:45+08:00",
+      "source_time": "2026-12-22T16:14:45+08:00",
       "status": "single_source",
       "crosscheck": null,
       "source_date": "2026-12-22"
@@ -776,7 +776,7 @@
       "volume_raw": 153956179.0,
       "amount": 363548560000.0,
       "turnover_pct": 2.82,
-      "source_time": "2026-12-22T15:52:00+08:00",
+      "source_time": "2026-12-22T16:14:00+08:00",
       "status": "single_source",
       "crosscheck": null,
       "source_date": "2026-12-22"
@@ -799,7 +799,7 @@
       "volume_raw": 11251900.0,
       "amount": 87603290000.0,
       "turnover_pct": 1.54,
-      "source_time": "2026-12-22T15:51:09+08:00",
+      "source_time": "2026-12-22T16:14:09+08:00",
       "status": "single_source",
       "crosscheck": null,
       "source_date": "2026-12-22"
