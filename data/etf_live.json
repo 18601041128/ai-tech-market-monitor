@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "timezone": "Asia/Shanghai",
-  "fetched_at": "2026-12-24T20:17:36+08:00",
+  "fetched_at": "2026-12-24T21:41:01+08:00",
   "trading_date": "2026-12-24",
-  "runtime_seconds": 5.93,
+  "runtime_seconds": 5.6,
   "counts": {
     "expected": 27,
     "received": 27,
