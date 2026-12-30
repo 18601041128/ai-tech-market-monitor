@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "timezone": "Asia/Shanghai",
-  "fetched_at": "2026-12-30T22:03:26+08:00",
+  "fetched_at": "2026-12-30T22:58:20+08:00",
   "trading_date": "2026-12-30",
-  "runtime_seconds": 4.18,
+  "runtime_seconds": 8.66,
   "counts": {
     "expected": 27,
     "received": 27,
@@ -157,7 +157,7 @@
       "prev_close": 0.374,
       "volume_raw": 40633566.0,
       "amount": 1494330000.0,
-      "turnover_pct": 6.85,
+      "turnover_pct": 6.96,
       "source_time": "2026-12-30T16:14:40+08:00",
       "status": "verified_2_sources",
       "crosscheck": {
@@ -221,7 +221,7 @@
       "prev_close": 0.89,
       "volume_raw": 7001781.0,
       "amount": 609120000.0,
-      "turnover_pct": 3.74,
+      "turnover_pct": 3.73,
       "source_time": "2026-12-30T16:14:42+08:00",
       "status": "verified_2_sources",
       "crosscheck": {
@@ -338,7 +338,7 @@
       "prev_close": 1.396,
       "volume_raw": 641962.0,
       "amount": 89280000.0,
-      "turnover_pct": 3.76,
+      "turnover_pct": 3.77,
       "source_time": "2026-12-30T16:14:51+08:00",
       "status": "verified_2_sources",
       "crosscheck": {
@@ -460,7 +460,7 @@
       "prev_close": 0.813,
       "volume_raw": 22138931.0,
       "amount": 1790700000.0,
-      "turnover_pct": 4.86,
+      "turnover_pct": 4.87,
       "source_time": "2026-12-30T16:14:57+08:00",
       "status": "verified_2_sources",
       "crosscheck": {
@@ -582,7 +582,7 @@
       "prev_close": 1.289,
       "volume_raw": 51296805.0,
       "amount": 6588300000.0,
-      "turnover_pct": 4.75,
+      "turnover_pct": 4.74,
       "source_time": "2026-12-30T16:14:47+08:00",
       "status": "verified_2_sources",
       "crosscheck": {
@@ -612,7 +612,7 @@
       "prev_close": 1.328,
       "volume_raw": 758914.0,
       "amount": 98810000.0,
-      "turnover_pct": 8.32,
+      "turnover_pct": 8.35,
       "source_time": "2026-12-30T16:14:54+08:00",
       "status": "verified_2_sources",
       "crosscheck": {
